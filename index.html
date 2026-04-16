@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>iPhone 17 Pro Max UI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="iphone-frame">
+      <input type="checkbox" id="faceid-trigger" hidden checked />
+      <input type="checkbox" id="unlock-trigger" hidden />
+      <input type="checkbox" id="island-trigger" hidden />
+      <input type="checkbox" id="app-trigger" hidden />
+      <input type="checkbox" id="cc-trigger" hidden />
+
+      <div class="screen">
+        <div class="wallpaper-container">
+          <div class="wallpaper lock-wp"></div>
+          <div class="wallpaper home-wp"></div>
+        </div>
+
+        <div class="status-bar">
+          <div class="time">9:41</div>
+          <div class="status-icons">
+            <div class="signal">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="battery">
+              5G
+              <div class="bat-level"></div>
+            </div>
+          </div>
+        </div>
+
+        <label for="island-trigger" class="dynamic-island">
+          <div class="island-content">
+            <div class="island-small">
+              <div class="wave-icon"></div>
+            </div>
+            <div class="island-expanded">
+              <div class="music-player">
+                <div class="album-art"></div>
+                <div class="track-info">
+                  <b>Pink + White</b>
+                  <span>Frank Ocean</span>
+                </div>
+                <div class="playback-controls">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </label>
+
+        <div class="lock-screen layer">
+          <div class="face-id-ui">
+            <div class="face-id-ring"></div>
+            <div class="face-id-check"></div>
+          </div>
+
+          <div class="lock-header">
+            <div class="date">Thursday, April 16</div>
+            <div class="clock">09:41</div>
+          </div>
+
+          <div class="notifications">
+            <div class="notif"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
